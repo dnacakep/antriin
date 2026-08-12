@@ -1,0 +1,16 @@
+# Pretty URLs: /v/slug dan /tv/slug (relatif terhadap folder project)
+Options -MultiViews
+RewriteEngine On
+
+# /v/<slug>
+RewriteRule ^v/([a-z0-9-]+)/?$ v.php?slug=$1 [L,QSA]
+# /tv/<slug>
+RewriteRule ^tv/([a-z0-9-]+)/?$ tv.php?slug=$1 [L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]
+
+# Keamanan dasar
+Options -Indexes
+ServerSignature Off

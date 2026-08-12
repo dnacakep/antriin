@@ -1,0 +1,16 @@
+# Tool agent (bukan bagian aplikasi)
+.agents/
+.claude/
+.qwen/
+skills-lock.json
+
+# Upload & file runtime
+uploads/*
+!uploads/.gitkeep
+
+# Konfigurasi lokal
+config.local.php
+
+# Log & sementara
+*.log
+nul
